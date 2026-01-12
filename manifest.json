@@ -1,0 +1,20 @@
+
+{
+  "short_name": "整数24点",
+  "name": "整数24点大师 - 纯净数学闯关",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/5351/5351486.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#4f46e5",
+  "background_color": "#f8fafc",
+  "orientation": "portrait",
+  "scope": "/",
+  "description": "专门针对整数运算规则设计的24点口算训练工具。"
+}
